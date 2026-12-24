@@ -38,7 +38,7 @@
 /* --- HERO SECTION --- */
 .algo-header {
     background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
-                url('https://joekakone.github.io/static/img/shutterstock-cover.jpg') !important;
+                url('/static/img/shutterstock-cover.jpg') !important;
     background-size: cover !important;
     background-position: center !important;
     padding: 160px 0 100px;
