@@ -11,7 +11,7 @@
 
     <!-- Page description -->
     
-      <meta name="description" content="S’il y a bien une chose que l’on déteste quand on écrit des algorithmes ou des programmes informatiques, c’est la redondance, c’est-à-dire la répétition des instructions. Lorsque certaines instructions reviennent plusieurs fois, il est recommandé . Il s'agit également d'une question d'organisation d'où la modularité." />
+      <meta name="description" content="S’il y a bien une chose que l’on déteste quand on écrit des algorithmes ou des programmes informatiques, c’est la redondance, c’est-à-dire la répétition des instructions. Lorsque certaines instructions reviennent plusieurs fois, il est recommandé de découper l'algorithme en sous-programmes pour gagner en clarté et en modularité." />
     
 
     <!-- Page author -->
@@ -13291,7 +13291,7 @@
             <div class="row justify-content-center mt-5">
                 <div class="col-lg-10">
                     <p class="lead text-muted cust-justify mb-0" style="line-height: 1.6;">
-                        S’il y a bien une chose que l’on déteste quand on écrit des algorithmes ou des programmes informatiques, c’est la redondance, c’est-à-dire la répétition des instructions. Lorsque certaines instructions reviennent plusieurs fois, il est recommandé . Il s'agit également d'une question d'organisation d'où la modularité.
+                        S’il y a bien une chose que l’on déteste quand on écrit des algorithmes ou des programmes informatiques, c’est la redondance, c’est-à-dire la répétition des instructions. Lorsque certaines instructions reviennent plusieurs fois, il est recommandé de découper l'algorithme en sous-programmes pour gagner en clarté et en modularité.
                     </p>
                 </div>
             </div>
@@ -13360,13 +13360,13 @@
 
                     <button
                         class="btn btn-link p-2 text-decoration-none shadow-none collapse-trigger collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#collapse-3092"
+                        data-bs-toggle="collapse" data-bs-target="#collapse-4686"
                         aria-expanded="false">
                         <i class="fas fa-chevron-right chevron-icon"></i>
                     </button>
                 </div>
 
-                <div class="collapse " id="collapse-3092">
+                <div class="collapse " id="collapse-4686">
                     <nav class="nav flex-column ms-2 mt-1">
 
                         
@@ -13536,13 +13536,13 @@
 
                     <button
                         class="btn btn-link p-2 text-decoration-none shadow-none collapse-trigger collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#collapse-5892"
+                        data-bs-toggle="collapse" data-bs-target="#collapse-2490"
                         aria-expanded="false">
                         <i class="fas fa-chevron-right chevron-icon"></i>
                     </button>
                 </div>
 
-                <div class="collapse " id="collapse-5892">
+                <div class="collapse " id="collapse-2490">
                     <nav class="nav flex-column ms-2 mt-1">
 
                         
@@ -13644,13 +13644,13 @@
 
                     <button
                         class="btn btn-link p-2 text-decoration-none shadow-none collapse-trigger "
-                        data-bs-toggle="collapse" data-bs-target="#collapse-3732"
+                        data-bs-toggle="collapse" data-bs-target="#collapse-8826"
                         aria-expanded="true">
                         <i class="fas fa-chevron-right chevron-icon"></i>
                     </button>
                 </div>
 
-                <div class="collapse show" id="collapse-3732">
+                <div class="collapse show" id="collapse-8826">
                     <nav class="nav flex-column ms-2 mt-1">
 
                         
@@ -13752,13 +13752,13 @@
 
                     <button
                         class="btn btn-link p-2 text-decoration-none shadow-none collapse-trigger collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#collapse-1616"
+                        data-bs-toggle="collapse" data-bs-target="#collapse-7319"
                         aria-expanded="false">
                         <i class="fas fa-chevron-right chevron-icon"></i>
                     </button>
                 </div>
 
-                <div class="collapse " id="collapse-1616">
+                <div class="collapse " id="collapse-7319">
                     <nav class="nav flex-column ms-2 mt-1">
 
                         
@@ -13877,13 +13877,13 @@
 
                     <button
                         class="btn btn-link p-2 text-decoration-none shadow-none collapse-trigger collapsed"
-                        data-bs-toggle="collapse" data-bs-target="#collapse-7895"
+                        data-bs-toggle="collapse" data-bs-target="#collapse-1620"
                         aria-expanded="false">
                         <i class="fas fa-chevron-right chevron-icon"></i>
                     </button>
                 </div>
 
-                <div class="collapse " id="collapse-7895">
+                <div class="collapse " id="collapse-1620">
                     <nav class="nav flex-column ms-2 mt-1">
 
                         
@@ -14002,9 +14002,34 @@
 
                         
 
-                        <p>Il s'agit de réorganiser l'algorithme en sous-programmes
-Dans la suite, on utilisera <code>programme</code> au lieu de <code>algorithme</code>.</p>
-<p>Par exemple si l’on doit</p>
+                        <h2 id="ce-que-nous-avons-vu">Ce que nous avons vu<a class="headerlink" href="#ce-que-nous-avons-vu" title="Permanent link">#</a></h2>
+<p>Découper un algorithme en sous-programmes permet de rendre votre logique <strong>modulaire, lisible et réutilisable</strong> :</p>
+<ul>
+<li><strong>Les procédures</strong> : exécutent une série d'instructions (par exemple afficher un menu ou trier un tableau en place) sans retourner de valeur directe.</li>
+<li><strong>Les fonctions</strong> : réalisent un calcul et <strong>renvoient une valeur</strong> exploitable dans une expression ou une affectation.</li>
+<li><strong>Paramètres et portée</strong> : distinguer les variables locales des variables globales limite les effets de bord et facilite le débogage.</li>
+</ul>
+<h2 id="quand-utiliser-une-procedure-ou-une-fonction">Quand utiliser une procédure ou une fonction ?<a class="headerlink" href="#quand-utiliser-une-procedure-ou-une-fonction" title="Permanent link">#</a></h2>
+<table>
+<thead>
+<tr>
+<th>Besoin</th>
+<th>Choix recommandé</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Effectuer une action (affichage, écriture, mise à jour)</td>
+<td><strong>Procédure</strong></td>
+</tr>
+<tr>
+<td>Calculer et retourner un résultat (moyenne, minimum, validation)</td>
+<td><strong>Fonction</strong></td>
+</tr>
+</tbody>
+</table>
+<hr />
+<p><em>Prochaine étape : allez plus loin dans l'organisation de vos données avec <a href="/learning/algorithmique/partie-4-les-structures-de-donnees/">la partie 4 sur les structures de données</a>.</em></p>
 
                     </section>
 
